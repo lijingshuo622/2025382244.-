@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>张凡 · 网络安全方向个人主页</title>
+    <meta name="description" content="张凡的个人主页：郑州信息科技职业学院 2025 级网络安全专业，记录网页设计课程项目、Web 安全实验与学习历程。">
+    <meta name="author" content="张凡">
+    <meta name="theme-color" content="#05070b">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23070a10'/><text x='16' y='22' font-family='monospace' font-size='13' fill='%233ef2a4' text-anchor='middle'>ZF</text></svg>">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">跳到主要内容</a>
+
+    <!-- ===== 背景层：网格 / 光晕 / 矩阵雨 / 鼠标光斑 ===== -->
+    <div class="bg-glow" aria-hidden="true"></div>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <canvas class="matrix" id="matrixRain" aria-hidden="true"></canvas>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <!-- ===== 导航 ===== -->
+    <header class="nav" id="nav">
+        <div class="container nav-inner">
+            <a class="brand" href="#hero" aria-label="张凡的个人主页，返回首屏">
+                <span class="brand-mark">ZF</span>
+                <span class="brand-name">张凡<span class="brand-sub">/ 网络安全</span></span>
+            </a>
+
+            <nav class="nav-links" id="navLinks" aria-label="主导航">
+                <a href="#about">关于</a>
+                <a href="#skills">技能</a>
+                <a href="#works">作品</a>
+                <a href="#path">历程</a>
+                <a href="#contact">联系</a>
+            </nav>
+
+            <button class="nav-toggle" id="navToggle" type="button"
+                    aria-label="打开导航菜单" aria-controls="navLinks" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <div class="nav-progress" id="navProgress" aria-hidden="true"></div>
+    </header>
+
+    <main id="main">
+        <!-- ===== 01 首屏 ===== -->
+        <section class="hero" id="hero">
+            <div class="hero-watermark" aria-hidden="true">WEB SECURITY · 2026</div>
+
+            <div class="container hero-grid">
+                <div class="hero-main">
+                    <p class="eyebrow reveal">2026 秋 · 网页设计个人项目</p>
+                    <h1 class="hero-title reveal"><span class="hero-name" data-text="张凡">张凡</span></h1>
+                    <p class="hero-role reveal">网络安全专业在读，前端与攻防都在学</p>
+                    <p class="hero-desc reveal">
+                        平时在学 HTML、CSS 和一点 JavaScript，也在靶场里复现 SQL 注入、文件上传这些漏洞。
+                        这个页面是《网页设计》的课程作业，做的过程都记在下面的作品和历程里。
+                    </p>
+                    <div class="hero-actions reveal">
+                        <a class="btn btn-primary" href="#works">看看作品<span class="btn-arrow" aria-hidden="true">→</span></a>
+                        <a class="btn btn-ghost" href="#contact">联系我</a>
+                    </div>
+                    <ul class="hero-meta reveal">
+                        <li>郑州</li>
+                        <li>郑州信息科技职业学院</li>
+                        <li>25 网络安全 · 2025382244</li>
+                    </ul>
+                </div>
+
+                <aside class="status-card reveal" aria-label="本周进度">
+                    <div class="status-head">
+                        <span class="status-title">本周进度</span>
+                        <span class="status-week">W16 / W17</span>
+                    </div>
+                    <ul class="status-list">
+                        <li class="done">
+                            <span class="status-tag">已完成</span>
+                            <span class="status-name">个人主页 · 三分离重构</span>
+                            <span class="status-time">12.18</span>
+                        </li>
+                        <li class="doing">
+                            <span class="status-tag">进行中</span>
+                            <span class="status-name">交互细节与手机端复查</span>
+                            <span class="status-time">12.21</span>
+                        </li>
+                        <li class="done">
+                            <span class="status-tag">已完成</span>
+                            <span class="status-name">PHP 文件上传漏洞实验</span>
+                            <span class="status-time">11.26</span>
+                        </li>
+                    </ul>
+                    <p class="status-foot">《网页设计》个人网站主线 · 第 16 周</p>
+                </aside>
+            </div>
+            <div class="hero-scroll" aria-hidden="true"><span class="scroll-track"></span>SCROLL</div>
+        </section>
+
+        <!-- ===== 02 关于我 ===== -->
+        <section class="section" id="about">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">01 / About</p>
+                    <h2 class="section-title">关于我</h2>
+                    <p class="section-note">一个还在补基础的学生，先把能跑的东西做出来，再回头讲清楚它为什么能跑。</p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p class="about-lead reveal">
+                            我是张凡，郑州信息科技职业学院 <strong>2025 级网络安全专业</strong>学生。
+                            <strong>比起背概念，我更愿意把东西真正跑起来</strong>：一个页面从骨架到上线，
+                            一个上传点从绕过到修复，过程里踩过的坑才是我真正记住的部分。
+                        </p>
+                        <p class="about-lead reveal">
+                            这学期主要在两个方向上花时间：一是写下这个个人主页，把 HTML 结构、CSS 布局和原生 JS
+                            交互一个个练过去；二是跟完 Web 安全的基础实验链路——SQL 注入、XSS、CSRF、文件上传绕过，
+                            每做完一个都会留下复现步骤和修复思路。
+                        </p>
+
+                        <dl class="facts reveal">
+                            <div><dt>专业</dt><dd>网络安全 · 2025 级</dd></div>
+                            <div><dt>学号</dt><dd>2025382244</dd></div>
+                            <div><dt>方向</dt><dd>Web 安全 · 前端开发</dd></div>
+                            <div><dt>工具</dt><dd>VS Code · Burp Suite · phpStudy · Nmap</dd></div>
+                            <div><dt>状态</dt><dd>在读 · 开放实习与项目合作</dd></div>
+                        </dl>
+                    </div>
+
+                    <div class="about-cards">
+                        <article class="info-card spot reveal">
+                            <h3><span class="idx">01</span>在做什么</h3>
+                            <p>网页设计课程的个人网站、PHP 文件上传漏洞靶场实验、等保 2.0 资产梳理，三条线同时推进。</p>
+                        </article>
+                        <article class="info-card spot reveal">
+                            <h3><span class="idx">02</span>怎么学</h3>
+                            <p>先跑通再补原理：遇到报错先看控制台，再回文档找原因，最后写成一条能直接复用的笔记。</p>
+                        </article>
+                        <article class="info-card spot reveal">
+                            <h3><span class="idx">03</span>想去哪</h3>
+                            <p>往 Web 安全工程师方向走。短期目标是把渗透测试流程完整走一遍，并且每一步都留下可复现的记录。</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 03 技能 ===== -->
+        <section class="section section-alt" id="skills">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">02 / Skills</p>
+                    <h2 class="section-title">技能与工具</h2>
+                    <p class="section-note">只写真正上手做过的东西，学到一半的会老实标出来。</p>
+                </div>
+
+                <div class="skills-grid">
+                    <article class="skill-card spot reveal">
+                        <div class="skill-head"><h3>前端开发</h3><span>FRONT-END</span></div>
+                        <p>手写语义化结构，用 Flex / Grid 排版，让页面在手机上也站得住。</p>
+                        <ul class="skill-tags">
+                            <li class="chip">HTML5 语义化</li>
+                            <li class="chip">CSS 变量与布局</li>
+                            <li class="chip">Flex / Grid</li>
+                            <li class="chip">原生 JavaScript</li>
+                            <li class="chip">响应式适配（在学）</li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-card spot reveal">
+                        <div class="skill-head"><h3>后端与数据</h3><span>BACK-END</span></div>
+                        <p>能独立把表单接进数据库，也知道哪些写法会把数据库交出去。</p>
+                        <ul class="skill-tags">
+                            <li class="chip">PHP 基础语法</li>
+                            <li class="chip">MySQL 增删改查</li>
+                            <li class="chip">表单与文件上传处理</li>
+                            <li class="chip">预处理语句防注入</li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-card spot reveal">
+                        <div class="skill-head"><h3>安全攻防</h3><span>SECURITY</span></div>
+                        <p>从原理到利用再到加固，每个漏洞都自己复现过一轮。</p>
+                        <ul class="skill-tags">
+                            <li class="chip">SQL 注入 / XSS / CSRF</li>
+                            <li class="chip">文件上传绕过</li>
+                            <li class="chip">Burp Suite 抓包改包</li>
+                            <li class="chip">Nmap / wafw00f 信息收集</li>
+                            <li class="chip">等保 2.0 流程（在学）</li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-card spot reveal">
+                        <div class="skill-head"><h3>工具与协作</h3><span>TOOLING</span></div>
+                        <p>把重复动作交给工具，把时间留给真正卡住的地方。</p>
+                        <ul class="skill-tags">
+                            <li class="chip">VS Code</li>
+                            <li class="chip">Git / GitHub Pages</li>
+                            <li class="chip">Chrome DevTools</li>
+                            <li class="chip">phpStudy / Apache</li>
+                            <li class="chip">剪映基础剪辑</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <ul class="stack reveal">
+                    <li class="stack-label">工具箱</li>
+                    <li>VS Code</li>
+                    <li>Git</li>
+                    <li>GitHub Pages</li>
+                    <li>Burp Suite</li>
+                    <li>Nmap</li>
+                    <li>wafw00f</li>
+                    <li>phpStudy</li>
+                    <li>MySQL</li>
+                    <li>Chrome DevTools</li>
+                    <li>剪映</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ===== 04 作品 ===== -->
+        <section class="section" id="works">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">03 / Works</p>
+                    <h2 class="section-title">作品与实验</h2>
+                    <p class="section-note">三个都还在迭代，但每个都能讲清楚：我做了什么、哪一步卡住、最后怎么解决。</p>
+                </div>
+
+                <div class="works-grid">
+                    <article class="work-card spot reveal">
+                        <div class="thumb thumb-a">
+                            <svg viewBox="0 0 400 200" role="img" aria-label="个人主页的浏览器线框图">
+                                <rect x="40" y="30" width="320" height="140" rx="10" fill="none" stroke="currentColor" stroke-opacity=".5"/>
+                                <path d="M40 58h320" stroke="currentColor" stroke-opacity=".3"/>
+                                <circle cx="58" cy="44" r="3.5" fill="currentColor" fill-opacity=".6"/>
+                                <circle cx="70" cy="44" r="3.5" fill="currentColor" fill-opacity=".4"/>
+                                <circle cx="82" cy="44" r="3.5" fill="currentColor" fill-opacity=".25"/>
+                                <rect x="60" y="76" width="110" height="10" rx="5" fill="currentColor" fill-opacity=".38"/>
+                                <rect x="60" y="98" width="150" height="6" rx="3" fill="currentColor" fill-opacity=".18"/>
+                                <rect x="60" y="112" width="120" height="6" rx="3" fill="currentColor" fill-opacity=".18"/>
+                                <rect x="60" y="132" width="64" height="22" rx="7" fill="currentColor" fill-opacity=".3"/>
+                                <rect x="252" y="76" width="86" height="78" rx="8" fill="none" stroke="currentColor" stroke-opacity=".32" stroke-dasharray="4 5"/>
+                            </svg>
+                            <span class="ghost">01</span>
+                        </div>
+                        <div class="work-body">
+                            <p class="work-meta">课程项目 <span>·</span> 2026.10 – 12</p>
+                            <h3>网络安全主题个人主页</h3>
+                            <p class="work-desc">
+                                从零手写的三分离单页站：用 CSS 变量统一配色和间距，IntersectionObserver 负责滚动出现与导航高亮，
+                                Canvas 画背景矩阵雨，全站适配手机端，最后通过 GitHub Pages 上线。
+                            </p>
+                            <ul class="work-tags">
+                                <li>HTML5</li>
+                                <li>CSS 变量</li>
+                                <li>原生 JS</li>
+                                <li>响应式</li>
+                            </ul>
+                            <p class="work-foot">独立完成 · 已上线</p>
+                        </div>
+                    </article>
+
+                    <article class="work-card spot reveal">
+                        <div class="thumb thumb-b">
+                            <svg viewBox="0 0 400 200" role="img" aria-label="文件上传与锁的示意图">
+                                <rect x="48" y="52" width="122" height="96" rx="10" fill="none" stroke="currentColor" stroke-opacity=".45"/>
+                                <path d="M48 78h122" stroke="currentColor" stroke-opacity=".28"/>
+                                <circle cx="62" cy="65" r="3" fill="currentColor" fill-opacity=".5"/>
+                                <path d="M109 132V96m0 0-13 13m13-13 13 13" fill="none" stroke="currentColor" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M176 100h44" stroke="currentColor" stroke-opacity=".4" stroke-dasharray="5 5"/>
+                                <path d="M214 92l9 8-9 8" fill="none" stroke="currentColor" stroke-opacity=".55" stroke-linecap="round"/>
+                                <rect x="246" y="86" width="92" height="72" rx="10" fill="none" stroke="currentColor" stroke-opacity=".6"/>
+                                <path d="M270 86V72a22 22 0 0 1 44 0v14" fill="none" stroke="currentColor" stroke-opacity=".42" stroke-width="2"/>
+                                <circle cx="292" cy="116" r="6" fill="currentColor" fill-opacity=".6"/>
+                                <path d="M292 122v14" stroke="currentColor" stroke-opacity=".55" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                            <span class="ghost">02</span>
+                        </div>
+                        <div class="work-body">
+                            <p class="work-meta">实验记录 <span>·</span> 2026.11</p>
+                            <h3>PHP 文件上传漏洞靶场</h3>
+                            <p class="work-desc">
+                                在本机 Apache + PHP 环境复现前端校验绕过、改后缀上传与一句话木马；
+                                再用白名单校验、随机重命名、上传目录禁止执行三层措施把口子补上，并验证修复有效。
+                            </p>
+                            <ul class="work-tags">
+                                <li>PHP</li>
+                                <li>Burp Suite</li>
+                                <li>代码审计</li>
+                                <li>修复验证</li>
+                            </ul>
+                            <p class="work-foot">靶场环境 · 全程留痕</p>
+                        </div>
+                    </article>
+
+                    <article class="work-card spot reveal">
+                        <div class="thumb thumb-c">
+                            <svg viewBox="0 0 400 200" role="img" aria-label="评估报告的文档与柱状图">
+                                <rect x="56" y="40" width="184" height="120" rx="10" fill="none" stroke="currentColor" stroke-opacity=".45"/>
+                                <rect x="80" y="66" width="118" height="7" rx="3.5" fill="currentColor" fill-opacity=".3"/>
+                                <rect x="80" y="88" width="94" height="7" rx="3.5" fill="currentColor" fill-opacity=".18"/>
+                                <rect x="80" y="110" width="132" height="7" rx="3.5" fill="currentColor" fill-opacity=".18"/>
+                                <rect x="80" y="132" width="70" height="7" rx="3.5" fill="currentColor" fill-opacity=".18"/>
+                                <rect x="266" y="112" width="16" height="48" rx="4" fill="currentColor" fill-opacity=".28"/>
+                                <rect x="290" y="88" width="16" height="72" rx="4" fill="currentColor" fill-opacity=".42"/>
+                                <rect x="314" y="64" width="16" height="96" rx="4" fill="currentColor" fill-opacity=".58"/>
+                                <path d="M258 50h82" stroke="currentColor" stroke-opacity=".3"/>
+                            </svg>
+                            <span class="ghost">03</span>
+                        </div>
+                        <div class="work-body">
+                            <p class="work-meta">课程报告 <span>·</span> 2026.12</p>
+                            <h3>信息系统资产评估报告</h3>
+                            <p class="work-desc">
+                                按等保 2.0 模板完成三甲医院场景的资产识别与赋值、威胁与脆弱性分析、风险值计算，
+                                最后整理成一份能直接交给评审看的整改建议。
+                            </p>
+                            <ul class="work-tags">
+                                <li>等保 2.0</li>
+                                <li>风险评估</li>
+                                <li>文档撰写</li>
+                            </ul>
+                            <p class="work-foot">小组协作 · 我负责资产与风险计算</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 05 学习历程 ===== -->
+        <section class="section section-alt" id="path">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">04 / Path</p>
+                    <h2 class="section-title">一学期的进度</h2>
+                    <p class="section-note">从"能打开"到"能拿出手"，一共走了四步。</p>
+                </div>
+
+                <ol class="timeline">
+                    <li class="reveal">
+                        <p class="tl-date">2026.09</p>
+                        <h3 class="tl-title">起步：先把第一个网页跑起来</h3>
+                        <p class="tl-desc">装 VS Code，认清 doctype / html / head / body，用 AI 生成第一版页面，再逐行读回去弄懂每一行在做什么。</p>
+                    </li>
+                    <li class="reveal">
+                        <p class="tl-date">2026.10</p>
+                        <h3 class="tl-title">骨架：语义化结构与板块规划</h3>
+                        <p class="tl-desc">搭出 header / nav / main / section / footer，定下个人介绍、技能、作品、联系四大板块，文件按 HTML、CSS、JS 分开。</p>
+                    </li>
+                    <li class="reveal">
+                        <p class="tl-date">2026.11</p>
+                        <h3 class="tl-title">美化与实战：布局 + 漏洞复现</h3>
+                        <p class="tl-desc">卡片化改版、统一配色与间距、加 hover 反馈；同时在靶场完成文件上传漏洞的绕过与修复，第一次把"攻击"和"防御"对上。</p>
+                    </li>
+                    <li class="reveal">
+                        <p class="tl-date">2026.12</p>
+                        <h3 class="tl-title">打磨与上线：响应式 + 交互细节</h3>
+                        <p class="tl-desc">补移动端菜单、滚动出现、导航高亮与返回顶部，压缩背景动效开销，准备第 16 周预答辩。</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ===== 06 联系 ===== -->
+        <section class="section" id="contact">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">05 / Contact</p>
+                    <h2 class="section-title">找到我</h2>
+                    <p class="section-note">课程作业、实习机会，或者只是想聊聊 Web 安全，都可以直接发邮件。</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="terminal reveal">
+                        <div class="terminal-bar">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <span class="terminal-name">zhangfan@sec ~ %</span>
+                        </div>
+                        <div class="terminal-body ready">
+                            <p><span class="cmd">$</span> cat contact.txt</p>
+                            <p><span class="dim">email</span>&nbsp;&nbsp;&nbsp;2025382244@qq.com</p>
+                            <p><span class="dim">github</span>&nbsp;&nbsp;github.com/zhangfan-sec</p>
+                            <p><span class="dim">school</span>&nbsp;&nbsp;郑州信息科技职业学院</p>
+                            <p><span class="dim">major</span>&nbsp;&nbsp;&nbsp;网络安全 · 25 级</p>
+                            <p><span class="cmd">$</span> echo "欢迎交流 Web 安全与前端"</p>
+                            <p class="dim">欢迎交流 Web 安全与前端</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-side">
+                        <!-- 下面两处地址换成你自己的真实邮箱和 GitHub 主页即可 -->
+                        <dl class="contact-list reveal">
+                            <div class="contact-row">
+                                <dt>邮箱</dt>
+                                <dd><a href="mailto:2025382244@qq.com">2025382244@qq.com</a></dd>
+                                <button class="copy-btn" type="button" data-copy="2025382244@qq.com">复制</button>
+                            </div>
+                            <div class="contact-row">
+                                <dt>GitHub</dt>
+                                <dd><a href="https://github.com/zhangfan-sec" target="_blank" rel="noopener">github.com/zhangfan-sec</a></dd>
+                                <span></span>
+                            </div>
+                            <div class="contact-row">
+                                <dt>学校</dt>
+                                <dd>郑州信息科技职业学院 · 网络安全专业</dd>
+                                <span></span>
+                            </div>
+                        </dl>
+                        <p class="contact-note reveal">页面里的代码、截图和实验记录，我都能当面讲清楚来路。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p class="footer-main">© <span id="year">2026</span> 张凡 · 2025382244</p>
+            <p class="footer-sub">《网页设计》课程个人作业 · 2026 秋 · 本站仅用于课程展示</p>
+        </div>
+    </footer>
+
+    <button class="to-top" id="toTop" type="button" aria-label="返回顶部">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
